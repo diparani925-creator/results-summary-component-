@@ -23,7 +23,7 @@ This component presents a user's overall test result alongside a dynamic breakdo
 ### Links
 
 - **Repository URL:** [https://github.com/diparani925-creator/results-summary-component-](https://github.com/diparani925-creator/results-summary-component-)
-- **Live Site URL:** [Add live site URL here](https://your-live-site-url.com)
+- **Live Site URL:** [https://diparani925-creator.github.io/results-summary-component-/](https://diparani925-creator.github.io/results-summary-component-/)
 
 ## Built With
 
@@ -76,4 +76,4 @@ Then open `http://localhost:4173/` in your browser.
 
 - **Dipa Rani**
   - GitHub: [@diparani925-creator](https://github.com/diparani925-creator)
-  - Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+  - Live Site URL: [https://diparani925-creator.github.io/results-summary-component-/](https://diparani925-creator.github.io/results-summary-component-/)
